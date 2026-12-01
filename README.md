@@ -1,6 +1,6 @@
 # **GDP_AAILAB**
 
-This repository contains the extended implementation developed by AAILAB for the SyntheticData project..
+This repository contains the extended implementation developed by AAILAB for the SyntheticData project.
 
 ## Directories
 ```
