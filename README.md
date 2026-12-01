@@ -1,6 +1,6 @@
 # **GDP_AAILAB**
 
-This is the code complemented by AAILAB in SyntheticData project.
+This repository contains the extended implementation developed by AAILAB for the SyntheticData project.
 
 ## Directories
 ```
@@ -67,7 +67,7 @@ sets_data/
     |--raw/
     |--trajectories/
 ```
-The GPS file under directory ``raw/``. The GPS file should contains ``[index, path_id, timestamp, longitude, latitude]``. 
+The GPS file under directory ``raw/``. The GPS file should contain ``[index, path_id, timestamp, longitude, latitude]``. 
 Using the min, max of ``[longitude, latitude]``, update the list variables ``bounds`` in ``Graph-Diffusion-Planning/loader/preprocess/mm/process_all.py``
 
 Then, execute the code below for data preparation.
